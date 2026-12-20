@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20T00:30:00Z",
+  "templates": [
+    {
+      "id": "remote_2026w51_christian_christmas_01",
+      "title": "Merry Christmas • Church Night",
+      "faith": "CHRISTIAN",
+      "category": "FESTIVALS",
+      "weeklyDay": null,
+      "festivalTag": "Christmas",
+      "tier": "PRO",
+      "imageUrl": "https://raw.githubusercontent.com/rajamurad941/SUVICHAR-APP/main/images/week_2026_51/christmas_church_night.webp",
+      "accentColorHex": "#FDE68A",
+      "textColorHex": "#FFFFFF",
+      "badgeText": "25 Dec",
+      "attribution": "क्रिसमस की शुभकामनाएँ",
+      "englishAttribution": "Merry Christmas",
+      "hindiQuote": "क्रिसमस मुबारक! आपके जीवन में शांति, प्रेम और नई उम्मीद की रोशनी हमेशा बनी रहे।",
+      "englishQuote": "Merry Christmas! May peace, love and new hope light up your life.",
+      "hinglishQuote": "Merry Christmas! Aapke jeevan mein shanti, prem aur nayi ummeed ki roshni hamesha bani rahe."
+    },
+    {
+      "id": "remote_2026w51_christian_sunday_01",
+      "title": "Blessed Sunday • Morning Grace",
+      "faith": "CHRISTIAN",
+      "category": "WEEKLY_SPECIAL",
+      "weeklyDay": "SUNDAY",
+      "festivalTag": null,
+      "tier": "FREE",
+      "imageUrl": "https://raw.githubusercontent.com/rajamurad941/SUVICHAR-APP/main/images/week_2026_51/blessed_sunday.webp",
+      "accentColorHex": "#FCD34D",
+      "textColorHex": "#FFFFFF",
+      "badgeText": "Sunday",
+      "attribution": "धन्य रविवार",
+      "englishAttribution": "Blessed Sunday",
+      "hindiQuote": "धन्य रविवार! ईश्वर की कृपा और शांति आज आपके हर कदम के साथ रहे।",
+      "englishQuote": "Blessed Sunday! May God's grace and peace walk with you today.",
+      "hinglishQuote": "Blessed Sunday! Ishwar ki kripa aur shanti aaj aapke har kadam ke saath rahe."
+    },
+    {
+      "id": "remote_2026w51_hindu_sunday_01",
+      "title": "Sunday Surya • Golden Dawn",
+      "faith": "HINDU",
+      "category": "WEEKLY_SPECIAL",
+      "weeklyDay": "SUNDAY",
+      "festivalTag": null,
+      "tier": "FREEMIUM",
+      "imageUrl": "https://raw.githubusercontent.com/rajamurad941/SUVICHAR-APP/main/images/week_2026_51/sunday_surya_dawn.webp",
+      "accentColorHex": "#FDE047",
+      "textColorHex": "#FFFFFF",
+      "badgeText": "Sunday",
+      "attribution": "सूर्य देव को नमन",
+      "englishAttribution": "Salutations to Surya Dev",
+      "hindiQuote": "शुभ रविवार! सूर्य देव की कृपा से आपके जीवन में ऊर्जा, स्वास्थ्य और सफलता का प्रकाश फैले।",
+      "englishQuote": "Happy Sunday! May Surya Dev bless your life with energy, health and success.",
+      "hinglishQuote": "Shubh Ravivar! Surya Dev ki kripa se aapke jeevan mein urja, sehat aur safalta ka prakash phaile."
+    }
+  ]
+}
