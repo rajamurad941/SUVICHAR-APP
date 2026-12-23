@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T00:00:10Z",
+  "updatedAt": "2026-12-23T10:11:14Z",
   "templates": [
+    {
+      "id": "remote_20261223_muslim_13_rajab_kaaba_night",
+      "title": "13 Rajab • Wiladat-e-Maula Ali",
+      "faith": "MUSLIM",
+      "category": "FESTIVALS",
+      "weeklyDay": null,
+      "festivalTag": "13 Rajab",
+      "tier": "PRO",
+      "imageUrl": "https://raw.githubusercontent.com/rajamurad941/SUVICHAR-APP/main/images/2026-12-23/muslim_13_rajab_kaaba_night.webp",
+      "accentColorHex": "#34D399",
+      "textColorHex": "#FFFFFF",
+      "badgeText": "13 Rajab",
+      "attribution": "١٣ رجب مبارک",
+      "englishAttribution": "13 Rajab Mubarak",
+      "hindiQuote": "तेरह रजब मुबारक! या रब, हज़रत अली की सीरत से हमें इंसाफ़, हिम्मत और सुकून अता फ़रमा।",
+      "englishQuote": "13 Rajab Mubarak! May the life of Hazrat Ali inspire justice, courage, and peace in every heart.",
+      "hinglishQuote": "13 Rajab Mubarak! Ya Rabb, Hazrat Ali ki seerat se hamein insaaf, himmat aur sukoon ata farma."
+    },
     {
       "id": "remote_20261223_hindu_wednesday_ganesh_emerald",
       "title": "Wednesday Ganesh • Emerald Arch Blessings",
